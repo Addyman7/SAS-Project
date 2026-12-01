@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_spend_repayment_penalties",
+  "source_file": "Project 1.sas",
+  "source_blob_sha": "6d818dba0d4ad72b4712c6b16bbe5cb361e32729",
+  "source_commit": "175afac1ec6ff74c2b3f3dff4095549dc94fe764",
+  "notes": "Lines 50-end of Project 1.sas (monthly spend/repayment per customer for 2004-2006, penalties, credits, cashback, category and segment summaries) run unmodified; the three Excel PROC IMPORTs and the Month conversion step are replaced by inline sample rows that already carry Month_date."
+}

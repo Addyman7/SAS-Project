@@ -1,0 +1,52 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Sample rows standing in for the Customer Acquisition workbook (PROC IMPORT) */
+5          data Customer_Acquisition_Cleaning;
+6              infile datalines dsd truncover;
+7              input Customer Age City :$12. Limit Segment :$10.;
+8          datalines;
+15         ;
+16         run;
+NOTE: DATA WORK.CUSTOMER_ACQUISITION_CLEANING
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.CUSTOMER_ACQUISITION_CLEANING has 6 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17
+18
+19         /* Calculate the mean age of customers */
+20         PROC SQL;
+21              SELECT MEAN(Age) INTO :mean_age FROM Customer_Acquisition_Cleaning WHERE Age >= 18;
+22         QUIT;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+23
+24         /* Replace the values of age less than 18 with the calculated mean age */
+25         DATA Customer_Acquisition_Cleaning;
+26              SET Customer_Acquisition_Cleaning;
+27              IF Age < 18 THEN Age = &mean_age.;
+28         RUN;
+NOTE: DATA WORK.CUSTOMER_ACQUISITION_CLEANING
+
+
+NOTE: There were 6 observations read from the data set WORK.CUSTOMER_ACQUISITION_CLEANING.
+NOTE: The data set WORK.CUSTOMER_ACQUISITION_CLEANING has 6 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29         proc print data=Customer_Acquisition_Cleaning;
+30         run;
+NOTE: PROC PRINT data=WORK.CUSTOMER_ACQUISITION_CLEANING
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables
+
+NOTE: There were 6 observations read from the data set WORK.CUSTOMER_ACQUISITION_CLEANING.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

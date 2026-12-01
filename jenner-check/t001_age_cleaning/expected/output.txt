@@ -1,0 +1,16 @@
+                                                   The Jenner System               04:21 Tuesday, December 1, 2026     1
+
+
+--------
+    43.8
+                                                   The Jenner System               04:21 Tuesday, December 1, 2026     2
+
+                               Obs    Customer     Age    City         Limit    Segment
+
+                                1         1       34.0    BANGALORE    50000    Gold
+                                2         2       43.8    CALCUTTA     30000    Silver
+                                3         3       52.0    COCHIN       80000    Platinum
+                                4         4       27.0    BOMBAY       40000    Gold
+                                5         5       61.0    DELHI        25000    Silver
+                                6         6       45.0    CHENNAI      60000    Platinum
+
