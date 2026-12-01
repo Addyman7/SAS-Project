@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T04:21:58.549997Z",
+  "_captured_run_id": "r_a2e3f77784534e12ad0222fdd28bf924",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SPEND_2004 has 6 observations and 13 variables.",
+    "NOTE: The data set WORK.CATEGORY_SPENDING has 4 observations and 2 variables.",
+    "NOTE: The data set WORK.PROFIT_IN_2006 has 12 observations and 28 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

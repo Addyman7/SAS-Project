@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_age_cleaning",
+  "source_file": "Project 1.sas",
+  "source_blob_sha": "6d818dba0d4ad72b4712c6b16bbe5cb361e32729",
+  "source_commit": "175afac1ec6ff74c2b3f3dff4095549dc94fe764",
+  "notes": "Lines 7-17 of Project 1.sas (mean age of adults, replace under-18 ages) run unmodified; the Excel PROC IMPORT is replaced by six inline sample customers."
+}
